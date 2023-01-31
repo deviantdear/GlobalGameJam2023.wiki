@@ -10,9 +10,9 @@ Welcome to the Global Game Jam 2023 Wiki by Some Nerds
 
 ### Stretch Diversifiers
 
-*Representation Matters: Have multiple options for the appearance of the main character, such as gender identity, race, height, age, disability, etc.
+* Representation Matters: Have multiple options for the appearance of the main character, such as gender identity, race, height, age, disability, etc.
 
-*Caption Contest: 2023 is the 30th anniversary of subtitling in games. Your game has text equivalents for both speech and important sounds.
+* Caption Contest: 2023 is the 30th anniversary of subtitling in games. Your game has text equivalents for both speech and important sounds.
 
 
 
