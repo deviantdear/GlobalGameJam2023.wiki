@@ -11,15 +11,14 @@ Paperboy/Paperboy2
 
 
 ## Specifications
-Limited Indexed color NES Palette: 
-[Palette](https://lospec.com/palette-list/nintendo-entertainment-system)
+* Limited Indexed color NES Palette: [Palette](https://lospec.com/palette-list/nintendo-entertainment-system)
+* Target screen resolution: ~256x224
+* Tile size: 16x16
+* Humans will stand around 1x2 tiles.
+* Cows/Horses side profile will be around 3x2, back/front profile approximately 1x2.
+* UI and Fonts should be pixely
 
-Target screen resolution: ~256x224
-Tile size: 16x16
-Humans will stand around 1x2 tiles.
-Cows/Horses side profile will be around 3x2, back/front profile approximately 1x2.
+# Fonts:
 
-Pixel art fonts
-Pixel art UI
 
  
