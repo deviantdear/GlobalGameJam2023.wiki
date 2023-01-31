@@ -26,4 +26,4 @@ Welcome to the GlobalGameJam2023 wiki!
 * [Style Attributes]()
 * [Sounds Needed]()
 * [Music Needed]()
-* [Schedule]()
+* [Schedule](https://docs.google.com/spreadsheets/d/1cCqcDQX7NvI4H6mpJ75wYSLDt9BNXoYc/edit#gid=686457849)
