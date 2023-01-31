@@ -1,4 +1,4 @@
-Welcome to the GlobalGameJam2023 wiki!
+Welcome to the Global Game Jam 2023 Wiki by Some Nerds
 ##  Index
 * [Game Design]()
 * [Summary]()
