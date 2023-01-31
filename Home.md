@@ -10,11 +10,11 @@ Welcome to the GlobalGameJam2023 wiki!
 * [Mechanics]()
 * [Level Design]()
 * [Themes]()
-* Ambience
-* Objects
-* Ambient
-* Interactive
-* Challenges
+1. * Ambience
+2. * Objects
+3. * Ambient
+4. * Interactive
+5. * Challenges
 * [Game Flow]()
 * [Development]()
 * [Abstract Classes]()
