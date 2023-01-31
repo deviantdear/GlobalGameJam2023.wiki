@@ -1,4 +1,15 @@
 Welcome to the Global Game Jam 2023 Wiki by Some Nerds
+
+### Diversifiers:
+
+* Creature Feature: Create a game that is played through the eyes of any non-human creature.
+
+* Sharing Is Caring (Sponsored by GitHub): Share the source code for your submission in a public GitHub repository and list the URL on your submission page.
+
+* Give your NPCs a brain, or even a heart (Sponsored by Inworld): What if your NPCs had knowledge, motivation and personality? What if your quest giver has a lot more to give? What if the princess doesn’t want to be saved? Surprise and delight players with AI-powered NPCs you create with natural language, then easily integrate them into your Unity, Unreal or node.js project. If you enjoy jamming with Inworld, you could get up to 0K for your project - details at [inworld.ai/grants](https://inworld.ai/grants)
+
+
+
 ##  Index
 * [Game Design]()
 * [Summary]()
