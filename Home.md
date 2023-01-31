@@ -8,11 +8,16 @@ Cow wanders through neighborhood in search for scrumptious roots, encounters cha
 * Valarie Adams
 * Matthew Thompson
 * Will Kostecki
+* Vi Prime
+* Tyler Shauger
 
 **Art Team**
 * Tyler Shauger
 * Katie Young-Shauger
 * Vi Prime
+
+**Music Team**
+*Michael Thompson
 
 ### Diversifiers:
 
