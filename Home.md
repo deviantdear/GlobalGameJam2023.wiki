@@ -1,5 +1,19 @@
 Welcome to the Global Game Jam 2023 Wiki by Some Nerds
 
+### Rootin Tootin Cow Game
+Cow wanders through neighborhood in search for scrumptious roots, encounters challenges along the way - 2D Top down vivid NES color palette 
+
+**Programming Team**
+* Isaac Pahona
+* Valarie Adams
+* Matthew Thompson
+* Will Kostecki
+
+**Art Team**
+* Tyler Shauger
+* Katie Young-Shauger
+* Vi Prime
+
 ### Diversifiers:
 
 * Creature Feature: Create a game that is played through the eyes of any non-human creature.
