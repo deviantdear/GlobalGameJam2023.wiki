@@ -1,6 +1,6 @@
 Welcome to the GlobalGameJam2023 wiki!
 ##  Index
-* [Game Design])
+* [Game Design]()
 * [Summary]()
 * [Gameplay]()
 * [Mindset]()
