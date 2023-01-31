@@ -6,7 +6,8 @@ EarthBound
 ![image](https://user-images.githubusercontent.com/1724913/215849210-d6378e1e-b05e-42d9-9385-1788fd65d0c2.png)
 
 Paperboy/Paperboy2
-![image](https://user-images.githubusercontent.com/1724913/215849575-3258465c-5b67-451d-992c-1c5a7b235d17.png)
+![image](https://user-images.githubusercontent.com/1724913/215850225-e3d42034-cc1e-47c0-a28b-29b80414563c.png)
+
 
 
 
