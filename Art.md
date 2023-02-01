@@ -20,6 +20,35 @@ Paperboy/Paperboy2
 * UI and Fonts should be pixely
 
 # Fonts:
+Header Font
+Text body font
 
+# UI Components:
+Title Graphic
+Main Menu UI
+* Panels
+* Borders
+* Buttons
+Game UI:
+* NPC emotion bubbles?
+* Hunger Bar
 
- 
+# Tiles & Sprites
+## Ground
+* Passable Ground
+  * Grass
+  * Asphalt
+  * Gravel
+* Impassable Ground
+  * Deep Water
+
+## Barriers
+* Passable
+  * Short fences
+  * Gates
+  * Shrubbery
+* Impassable
+  * Fences
+  * Buildings
+  * Junk Piles
+## 
