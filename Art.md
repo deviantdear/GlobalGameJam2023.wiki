@@ -51,4 +51,27 @@ Game UI:
   * Fences
   * Buildings
   * Junk Piles
-## 
+
+## Pickups
+* Food
+   * Potted Plants
+   * Garden Plants
+   * Mushrooms
+
+## NPCs
+* Friendly
+   * Cat lady
+   * Kids
+* Aggressive
+   * Karen/Ken
+   * Cow Tipping Teens
+   * Dogs
+   * Cowboys
+
+## Hazards
+* Dog houses
+* Vehicles
+* Grates/Drains
+* Electric Fence
+
+
