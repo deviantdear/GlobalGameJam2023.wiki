@@ -17,7 +17,7 @@ Cow wanders through neighborhood in search for scrumptious roots, encounters cha
 * Vi Prime
 
 **Music Team**
-*Michael Thompson
+* Michael Thompson
 
 ### Diversifiers:
 
